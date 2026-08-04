@@ -1,0 +1,26 @@
+{
+  "name": "easynews-plus-plus-addon",
+  "version": "1.0.0",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "test": "vitest run --passWithNoTests",
+    "test:watch": "vitest watch",
+    "test:coverage": "vitest run --coverage",
+    "build": "tsc --build",
+    "prepublish": "npm run build",
+    "start": "node dist/server.js",
+    "start:dev": "tsx watch src/server.ts"
+  },
+  "description": "Addon package for Easynews++",
+  "devDependencies": {
+    "@types/stremio-addon-sdk": "^1.6.12"
+  },
+  "dependencies": {
+    "easynews-plus-plus-api": "file:../api",
+    "easynews-plus-plus-shared": "file:../shared",
+    "parse-torrent-title": "^1.4.0",
+    "stremio-addon-sdk": "^1.6.10",
+    "axios": "^1.5.0"
+  }
+}

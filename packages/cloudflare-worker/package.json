@@ -1,0 +1,24 @@
+{
+  "name": "easynews-plus-plus-cloudflare-worker",
+  "version": "1.0.0",
+  "description": "Cloudflare Worker package for Easynews++",
+  "scripts": {
+    "test": "vitest run --passWithNoTests",
+    "test:watch": "vitest --watch",
+    "test:coverage": "vitest run --passWithNoTests",
+    "dev": "wrangler dev src/index.ts",
+    "deploy": "wrangler deploy --minify src/index.ts",
+    "preview": "wrangler versions upload --script src/index.ts",
+    "build": "tsc --build"
+  },
+  "dependencies": {
+    "easynews-plus-plus-addon": "file:../addon",
+    "easynews-plus-plus-shared": "file:../shared",
+    "hono": "^4.5.3",
+    "hono-stremio": "^0.1.1"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20250507.0",
+    "wrangler": "^4.14.3"
+  }
+}

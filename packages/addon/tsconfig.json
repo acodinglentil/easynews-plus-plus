@@ -1,0 +1,25 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "rootDir": "src",
+    "outDir": "dist",
+    "resolveJsonModule": true,
+    "composite": true,
+    "declaration": true
+  },
+  "include": [
+    "src/**/*",
+    "stremio-addon-sdk-builder.d.ts",
+    "stremio-addon-sdk.d.ts",
+    "follow-redirects.d.ts"
+  ],
+  "exclude": ["**/*.test.ts"],
+  "references": [
+    {
+      "path": "../api"
+    },
+    {
+      "path": "../shared"
+    }
+  ]
+}

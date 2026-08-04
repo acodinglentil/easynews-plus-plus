@@ -1,0 +1,16 @@
+{
+  "name": "easynews-plus-plus-api",
+  "version": "1.0.0",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "test": "vitest run --passWithNoTests",
+    "test:watch": "vitest --watch",
+    "test:coverage": "vitest run --coverage",
+    "build": "tsc --build"
+  },
+  "description": "API package for Easynews++",
+  "dependencies": {
+    "easynews-plus-plus-shared": "file:../shared"
+  }
+}
